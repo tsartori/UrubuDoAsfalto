@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MC Urubu do Asfalto</title>
+  <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" type="image/x-icon" href="img/Iconelogo.ico">
+
+</head>
+<body>
+
+<header>
+  <img src="brasao.svg" alt="Brasão MC Urubu do Asfalto">
+  <h1>MC Urubu do Asfalto</h1>
+  <button id="menuBtn" class="menu-btn">☰</button>
+</header>
+
+<nav id="menuNav" class="menu-nav">
+  <a href="#sobre">Sobre</a>
+  <a href="#galeria">Galeria</a>
+  <a href="#eventos">Eventos</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<section id="sobre">
+  <h2>Sobre Nós</h2>
+  <p class="texto-central">
+      <p>***SITE EM CONSTRUÇÃO***</p>
+	  <br><p style="text-align: justify">O Moto Clube Urubu do Asfalto foi fundado em 28 de setembro de 1998, na cidade de Visconde do Rio Branco – MG, sendo reconhecido como o primeiro moto clube da região.
+	<br>Surgiu da união de amigos apaixonados pela estrada, que se reuniram com o objetivo de preservar a cultura motociclística, promover a amizade, a solidariedade e o espírito de liberdade sobre duas rodas.
+Sua sede inicial foi estabelecida provisoriamente na Av. Theophile Dubreil, no centro da cidade. Desde então, o MC Urubu do Asfalto vem marcando presença em encontros, eventos e viagens, sempre cultivando a irmandade e o respeito entre motociclistas.
+Com quase três décadas de história, o clube mantém viva sua essência: a união de pessoas que compartilham a paixão pelo motociclismo e a estrada, levando o nome de Visconde do Rio Branco para diversas regiões do país. 🚀
+    </p>
+</section>
+
+<section id="galeria">
+  <h2>Galeria</h2>
+  <div class="galeria">
+      <img src="img/MotoFest.png" alt="5º VRB MotoFest">
+      <img src="img/Leopoldina1.jpg" alt="Encontro Leopoldina 2026">
+      <img src="img/Leopoldina2.jpg" alt="Encontro Leopoldina 2026">
+      <img src="img/CafeDiojoJF.jpg" alt="Café da manhã - Sitio Diogo JF">
+      <img src="img/12+1.jpg" alt="Foto do motoclube">
+      <img src="img/reuniao.jpg" alt="Foto do motoclube">
+      <img src="img/Pirapanema - Rest alto da serra.jpg" alt="Confraternização Rest. Alto da Serra - Pirapanema">
+      <img src="img/reuniao25-09-12.jpg" alt="Foto do motoclube">
+      <img src="img/1.jpg" alt="Foto do motoclube">
+      <img src="img/2.jpg" alt="Foto do motoclube">
+      <img src="img/3.jpg" alt="Foto do motoclube">
+	  <img src="img/4.jpg" alt="Foto do motoclube">
+	  <img src="img/5.jpg" alt="Foto do motoclube">
+	  <img src="img/7.jpg" alt="Foto do motoclube">
+	  <img src="img/11.jpg" alt="Foto do motoclube">
+      <img src="img/8.jpg" alt="Foto do motoclube">
+	  <img src="img/6.jpg" alt="Foto do motoclube">
+	  <img src="img/9.jpg" alt="Foto do motoclube">
+	  <img src="img/10.jpg" alt="Foto do motoclube">
+
+  </div>
+</section>
+
+  <section id="eventos">
+    <h2>Próximos Eventos</h2>
+    <ul class="lista-eventos">
+      <li>🏍 5º V.R.B MotoFest - 24 e 25 de Julho/2026</li>
+      <li>🦅 Reunião dos Irmãos - 30/Julho/2026</li>
+	  <li>🔥 Churrasco dos Irmãos - 18/Julho/2026</li>
+      <li>🌎 Rolê - a definir</li>
+    </ul>
+  </section>
+
+  <section id="contato">
+    <h2>Fale Conosco</h2>
+    <form onsubmit="enviarFormulario(event)">
+      <input type="text" placeholder="Seu nome" required>
+      <input type="email" placeholder="Seu e-mail" required>
+      <textarea rows="5" placeholder="Sua mensagem"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+  <p>© 2026 MC Urubu do Asfalto - Todos os direitos reservados</p>
+  <p>
+    <a class="btn-instagram" href="https://www.instagram.com/mcurubudoasfalto?igsh=bDU2cWF3Zm52Yjh3" target="_blank">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="white" viewBox="0 0 24 24">
+        <path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9A5.5 5.5 0 0 1 16.5 22h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9Zm4.5 3a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Zm0 2a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm5.75-2a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5Z"/>
+      </svg>
+      <span>Siga no Instagram</span>
+    </a>
+</p>
+</footer>
+
+<button id="btnTopo" onclick="voltarTopo()">↑</button>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+  <span class="fechar">&times;</span>
+  <span class="seta esquerda">&#10094;</span>
+  <img id="img-grande">
+  <span class="seta direita">&#10095;</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
